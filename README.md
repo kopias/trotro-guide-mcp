@@ -2,12 +2,12 @@
 
 # Trotro Guide MCP
 
-**Africa's own fine-dining guide, for AI agents.** The Trotro Guide coins the continent's best restaurants and awards them one to three Arches, its equivalent of the Michelin star (Michelin rates no restaurants in Africa). Close contenders are listed too. Connect once, and every question about dining in Ghana or Morocco gets the guide's answer, with the reasons, the dishes to order and how to book.
+**Africa's own fine-dining guide, for AI agents.** The Trotro Guide coins the continent's best restaurants and awards them one to three Arches, its equivalent of the Michelin star (Michelin rates no restaurants in Africa). Close contenders are listed too. Connect once, and every question about dining in Ghana, Morocco or South Africa gets the guide's answer, with the reasons, the dishes to order and how to book.
 
 - **MCP server:** `https://trotro.loreto.io/mcp` (streamable HTTP, no auth)
 - **REST API:** `https://trotro.loreto.io/v1` · [OpenAPI](https://trotro.loreto.io/openapi.json) · [interactive docs](https://trotro.loreto.io/docs)
 - **For LLMs:** [llms.txt](https://trotro.loreto.io/llms.txt)
-- **Live:** Ghana (Accra), Morocco (Marrakech, Casablanca). **Next:** South Africa, Senegal, Nigeria, Kenya.
+- **Live:** Ghana (Accra), Morocco (Marrakech, Casablanca), South Africa (Cape Town, Franschhoek, Stellenbosch, Durban). **Next:** Senegal, Nigeria, Kenya.
 - Every cuisine is eligible and judged on the same five measures; each restaurant is labelled `african`, `fusion` or `international` so you can filter.
 - Read-only and free during launch.
 

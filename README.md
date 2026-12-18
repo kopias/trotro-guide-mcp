@@ -8,6 +8,7 @@
 - **REST API:** `https://trotro.loreto.io/v1` · [OpenAPI](https://trotro.loreto.io/openapi.json) · [interactive docs](https://trotro.loreto.io/docs)
 - **For LLMs:** [llms.txt](https://trotro.loreto.io/llms.txt)
 - **Live:** Ghana (Accra), Morocco (Marrakech, Casablanca). **Next:** South Africa, Senegal, Nigeria, Kenya.
+- Every cuisine is eligible and judged on the same five measures; each restaurant is labelled `african`, `fusion` or `international` so you can filter.
 - Read-only and free during launch.
 
 ## Connect
@@ -38,7 +39,7 @@ Then ask: *"Where should we celebrate an anniversary in Accra?"* or *"Best Moroc
 
 | Tool | What it does |
 | --- | --- |
-| `search_restaurants` | Free-text search (a dish, chef, cuisine, mood or "fine dining"), with optional `country`, `city`, `neighbourhood`, `cuisine`, `designation` and `min_arches`. Coined restaurants rank first. A place named in the query ("dinner in Accra") limits results to it. |
+| `search_restaurants` | Free-text search (a dish, chef, cuisine, mood or "fine dining"), with optional `country`, `city`, `neighbourhood`, `cuisine`, `kitchen` (`african`, `fusion`, `international`), `designation` and `min_arches`. Coined restaurants rank first. A place named in the query ("dinner in Accra") limits results to it. |
 | `get_restaurant` | The full record for one restaurant: Arches and the five scores with reasons, editorial, chefs, signature dishes, price, hours, booking and images. |
 | `about_the_guide` | How the guide rates: the Arch, the five measures, coined restaurants and contenders. |
 | `list_magazine_issues` | Every issue of the Trotro Guide magazine, with cover, summary, PDF and contents. |
